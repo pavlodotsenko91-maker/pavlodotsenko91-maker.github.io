@@ -1,0 +1,88 @@
+.first-screen {
+    padding-top: 40px;
+}
+
+header {
+    height: 34px;
+
+}
+
+.logo {
+    background-image: url("./image/Group\ 162475\ \(1\).png");
+    width: 115px;
+    height: 34px;
+    background-size: cover;
+}
+
+.descktop-menu {
+    display: none;
+}
+
+#burger-icons {
+    color: white;
+}
+
+.hide {
+    display: none;
+}
+
+.mobile-list {
+    width: calc(100vw - 48px);
+    position: absolute;
+    left: -1000px;
+    background-color: gray;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.show-mobile {
+    left: 24px;
+    top: 100px;
+}
+
+.contact-btn {
+    background-color: transparent;
+    width: 157px;
+    height: 44px;
+    border-radius: 5px;
+    display: block;
+}
+main{
+    margin-top: 66px;
+}
+h1 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 150%;
+}
+.main-text{
+    max-width: 536px;
+}
+@media (min-width:815px) {
+    header {
+        height: 40px;
+    }
+
+    .logo {
+        width: 132px;
+        height: 40px;
+    }
+
+    .descktop-menu {
+        display: block;
+    }
+
+    .mobile-menu {
+        display: none;
+    }
+
+    .descktop-list {
+        gap: 40px;
+    }
+
+    h1 {
+        font: size 80px;;
+        line-height:84px;
+    }
+}
