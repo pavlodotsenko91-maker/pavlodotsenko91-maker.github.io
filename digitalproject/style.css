@@ -28,7 +28,10 @@ body {
 
 .flex {
     display: flex;
-
+    
+}
+.flex-wrap{
+    flex-wrap: wrap;
 }
 
 .justify-between {
@@ -38,21 +41,27 @@ body {
 .align-center {
     align-items: center;
 }
-.mt-30{
+
+.mt-30 {
     margin-top: 30px;
 }
-.m-auto{
+.mt-50{
+    margin-top: 50px;
+}
+.m-auto {
     margin-left: auto;
     margin-right: auto
 }
-.text-center{
+
+.text-center {
     text-align: center;
 }
+
 .text-white-70 {
     color: #FFFFFFB2;
 }
 
-.text-light{
+.text-light {
     color: #FFF;
 }
 
@@ -63,15 +72,31 @@ body {
     line-height: 28px;
 }
 
-.text-16-20{
-font-size: 16px;
-line-height: 28px;
-font-weight: 400;
-font-family: "Nunito Sans", sans-serif;
+.text-16-20 {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    font-family: "Nunito Sans", sans-serif;
 }
+
+.blue-button {
+    background: #5454D4;
+    border: none;
+    width: 166px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
 @media (min-width:680px) {
-    .text-16-20{
-font-size: 20px;
-line-height: 28px;
-}
+    .text-16-20 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .blue-button{
+        width: 204px;
+        height: 58px;
+    }
 }

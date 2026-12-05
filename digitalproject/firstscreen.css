@@ -59,6 +59,13 @@ h1 {
 .main-text{
     max-width: 536px;
 }
+.main-image{
+    background-image: url("./image/main-image.png");
+    width: 381px;
+    height: 414px;
+    background-size: cover;
+}
+
 @media (min-width:815px) {
     header {
         height: 40px;
@@ -84,5 +91,9 @@ h1 {
     h1 {
         font: size 80px;;
         line-height:84px;
+    }
+    .main-image{
+        width: 655px;
+        height: 712px;
     }
 }
