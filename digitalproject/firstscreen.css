@@ -30,9 +30,11 @@ header {
     width: calc(100vw - 48px);
     position: absolute;
     left: -1000px;
-    background-color: gray;
+    background-color: rgba(0, 0, 0,         50% );
     padding-top: 40px;
     padding-bottom: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
 }
 
 .show-mobile {
@@ -64,8 +66,19 @@ h1 {
     width: 381px;
     height: 414px;
     background-size: cover;
+    position: relative;
 }
-
+.main-vector1{
+    top: 25px;
+}
+.main-vector2{
+    top: 0;
+    right: 0;
+}
+.main-vector3{
+    left: -20px;
+    bottom: 0;
+}
 @media (min-width:815px) {
     header {
         height: 40px;
@@ -93,7 +106,7 @@ h1 {
         line-height:84px;
     }
     .main-image{
-        width: 655px;
-        height: 712px;
+        width: 550px;
+        height: 598px;
     }
 }

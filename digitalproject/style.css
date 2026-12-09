@@ -89,7 +89,27 @@ body {
     align-items: center;
     gap: 8px;
 }
-
+.vector1{
+    background-image: url("./image/Vector\ 13.png");
+    width: 61px;
+    height: 18px;   
+    position: absolute;
+    background-size: cover;
+}
+.vector2{
+    background-image: url("./image/vector2.png");
+    width: 36px;
+    height: 42px;
+    position: absolute;
+    background-size: cover;
+}
+.vector3{
+    width: 65px;
+    height: 75px;
+    background-image: url("./image/vector3.png");
+    position: absolute;
+    background-size: cover;
+}
 @media (min-width:680px) {
     .text-16-20 {
         font-size: 20px;
@@ -98,5 +118,17 @@ body {
     .blue-button{
         width: 204px;
         height: 58px;
+    }
+    .vector1{
+        width: 95px;
+        height: 28px;   
+    }
+    .vector2{
+        width: 51px;
+        height: 60px;
+    }
+    .vector3{
+        width: 104px;
+        height: 120px;
     }
 }
