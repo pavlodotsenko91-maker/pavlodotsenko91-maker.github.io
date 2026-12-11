@@ -79,6 +79,16 @@ h1 {
     left: -20px;
     bottom: 0;
 }
+.main-vector4{
+    right:0;  
+    bottom: 0;   
+}
+.main-claude{
+    width: 252px;
+    height: 666px;
+    transform: rotate(-41deg);
+    top: 0px;   
+}
 @media (min-width:815px) {
     header {
         height: 40px;

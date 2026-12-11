@@ -24,6 +24,7 @@ body {
     margin: auto;
     padding-left: 24px;
     padding-right: 24px;
+    position: relative;
 }
 
 .flex {
@@ -110,6 +111,20 @@ body {
     position: absolute;
     background-size: cover;
 }
+.vector4{
+    background-image: url("./image/vector4.png");
+    width: 26px;
+    height: 26px;
+    background-size: cover;
+    position: absolute;
+}
+.blue-claude{
+    filter: blur(100px);
+    background: linear-gradient(180deg, rgba(84, 84, 212, 0.27) 0%, rgba(84, 84, 212, 0.1134) 100%);
+    position: absolute;
+    border-radius: 999px;
+
+}
 @media (min-width:680px) {
     .text-16-20 {
         font-size: 20px;
@@ -130,5 +145,9 @@ body {
     .vector3{
         width: 104px;
         height: 120px;
+    }
+    .vector4{
+        width: 33px;
+        height: 33px;   
     }
 }
