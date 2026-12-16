@@ -29,16 +29,17 @@ header {
 .mobile-list {
     width: calc(100vw - 48px);
     position: absolute;
-    left: -1000px;
+    left: 24px;
+    top: -1000px;
     background-color: rgba(0, 0, 0,         50% );
     padding-top: 40px;
     padding-bottom: 40px;
     border-radius: 20px;
     backdrop-filter: blur(10px);
+    transition: 1s;
 }
 
 .show-mobile {
-    left: 24px;
     top: 100px;
 }
 

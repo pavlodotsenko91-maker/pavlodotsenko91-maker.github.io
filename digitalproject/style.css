@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
 @import url("./firstscreen.css");
+@import url("./best-chois.css");
 
 * {
     margin: 0px;
@@ -29,9 +30,10 @@ body {
 
 .flex {
     display: flex;
-    
+
 }
-.flex-wrap{
+
+.flex-wrap {
     flex-wrap: wrap;
 }
 
@@ -46,9 +48,11 @@ body {
 .mt-30 {
     margin-top: 30px;
 }
-.mt-50{
+
+.mt-50 {
     margin-top: 50px;
 }
+
 .m-auto {
     margin-left: auto;
     margin-right: auto
@@ -80,6 +84,13 @@ body {
     font-family: "Nunito Sans", sans-serif;
 }
 
+.text-36-60 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 150%;
+    font-family: "Nunito Sans", sans-serif;
+}
+
 .blue-button {
     background: #5454D4;
     border: none;
@@ -90,64 +101,79 @@ body {
     align-items: center;
     gap: 8px;
 }
-.vector1{
+
+.vector1 {
     background-image: url("./image/Vector\ 13.png");
     width: 61px;
-    height: 18px;   
+    height: 18px;
     position: absolute;
     background-size: cover;
 }
-.vector2{
+
+.vector2 {
     background-image: url("./image/vector2.png");
     width: 36px;
     height: 42px;
     position: absolute;
     background-size: cover;
 }
-.vector3{
+
+.vector3 {
     width: 65px;
     height: 75px;
     background-image: url("./image/vector3.png");
     position: absolute;
     background-size: cover;
 }
-.vector4{
+
+.vector4 {
     background-image: url("./image/vector4.png");
     width: 26px;
     height: 26px;
     background-size: cover;
     position: absolute;
 }
-.blue-claude{
+
+.blue-claude {
     filter: blur(100px);
     background: linear-gradient(180deg, rgba(84, 84, 212, 0.27) 0%, rgba(84, 84, 212, 0.1134) 100%);
     position: absolute;
     border-radius: 999px;
 
 }
+
 @media (min-width:680px) {
     .text-16-20 {
         font-size: 20px;
         line-height: 28px;
     }
-    .blue-button{
+
+    .text-36-60 {
+        font-size: 60px;
+    }
+
+    .blue-button {
         width: 204px;
         height: 58px;
     }
-    .vector1{
+
+    .vector1 {
         width: 95px;
-        height: 28px;   
+        height: 28px;
     }
-    .vector2{
+
+    .vector2 {
         width: 51px;
         height: 60px;
     }
-    .vector3{
+
+    .vector3 {
         width: 104px;
         height: 120px;
     }
-    .vector4{
+
+    .vector4 {
         width: 33px;
-        height: 33px;   
+        height: 33px;
     }
 }
