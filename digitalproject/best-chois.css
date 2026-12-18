@@ -1,7 +1,11 @@
-
+.best-chois-content{
+    max-width: 588px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
 
 video{
-    max-width: 1200px;
+    max-width: 1156px;
     height: auto;
     width: calc(100vw - 48px);
     border-radius: 20px;
