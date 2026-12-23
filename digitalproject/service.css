@@ -1,0 +1,22 @@
+.service{
+    padding-top: 100px;
+}
+.service-box{
+    width: 299px;
+}
+.service-box-img{
+    width: 69px;
+    height: 69px;
+}
+
+.service-img1{
+    background-image: url("./image/Icon\ \(2\).png");
+}
+
+.service-img2{
+    background-image: url("./image/Icon\ \(3\).png");
+}
+
+.service-img3{
+    background-image: url("./image/Icon\ \(2\).png");
+}
