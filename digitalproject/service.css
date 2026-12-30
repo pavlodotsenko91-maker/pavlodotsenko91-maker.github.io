@@ -18,5 +18,18 @@
 }
 
 .service-img3{
-    background-image: url("./image/Icon\ \(2\).png");
+    background-image: url("./image/Icon\ \(4\).png");
+}
+
+.service-vector3{
+    top: 100px;
+    }
+    .service-vector4{
+        top: 100px;
+        right: 20px;
+    }
+@media (min-width:815px) {
+    .service-vector3{
+    top: 0px;
+}
 }

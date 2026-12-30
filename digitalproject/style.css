@@ -40,11 +40,19 @@ body {
 .justify-between {
     justify-content: space-between;
 }
+.justify-center{
+    justify-content: center;
+}
 
 .align-center {
     align-items: center;
 }
-
+.row-gap-160{
+    row-gap: 160px;
+}
+.col-gap-100{
+    column-gap: 100px;
+}
 .gap-30 {
     gap: 30px;
 }
