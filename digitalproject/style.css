@@ -54,6 +54,9 @@ body {
 .col-gap-100{
     column-gap: 100px;
 }
+.gap-20{
+    gap: 15px;
+}
 .gap-30 {
     gap: 30px;
 }
