@@ -20,13 +20,28 @@
 .service-img3{
     background-image: url("./image/Icon\ \(4\).png");
 }
-
+.service-img4{
+    background-image: url("./image/Icon\ \(7\).png");
+}
+.service-img5{
+    background-image: url("./image/Icon\ \(8\).png");
+}
+.service-img6{
+    background-image: url("./image/Icon\ \(9\).png");
+}
 .service-vector3{
     top: 100px;
     }
     .service-vector4{
         top: 100px;
         right: 20px;
+    }
+    .cervice-claude1{
+        width: 467px;
+        height: 508px;
+        transform: rotate(54deg);
+        top: 0;
+        left: -250px;
     }
 @media (min-width:815px) {
     .service-vector3{

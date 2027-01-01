@@ -1,0 +1,20 @@
+.portfolio {
+    padding-top: 150px;
+}
+
+.portfolio-box {
+    width: 327px;
+    height: 246px;
+    border-radius: 12px;
+    border: 20px solid #1E1E20;
+    box-sizing: content-box;
+}
+.portfolio-img1{
+    background-image: url("./image/port1.png");
+}
+@media (min-width:680px) {
+    .portfolio-box {
+        width: 336px;
+        height: 253px;
+    }
+}
